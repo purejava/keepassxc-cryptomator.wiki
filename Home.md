@@ -19,8 +19,22 @@ The plugin is implemented as an uber-jar that consists of a couple of jar files 
 
 The jar-file `keepassxc-cryptomator-RELEASE_TAG.jar` just needs to be copied to Cryptomator which enables and configures the plugin for Cryptomator. The steps for different environments are described below.
 
+# Plug it in Cryptomator
+## Cryptomator installations on Mac, Linux and Windows
+With [PR 1759](https://github.com/cryptomator/cryptomator/pull/1759) Cryptomator introduces a configurable `pluginDir`, where the plugin can be copied into.
+
+The default values for the `pluginDir` on an unchanged Crytomator installation on the different operating systems are:
+| OS      | Default Dir |
+| ------- | ----------- |
+| Mac     | `~/Library/Application Support/Cryptomator/Plugins` |
+| Linux   | `~/.local/share/Cryptomator/plugins` |
+| Windows | `~/AppData/Roaming/Cryptomator/Plugins` |
+
+Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator Preferences as shown in the screenshot above.
 ## Development
 When Cryptomator has been compiled via the CLI with `mvn clean install`, a `target/libs` folder gets created.
 The plugin file just needs to be copied to the `target/libs` folder and your are good to go.
 
 Just start the according launcher-script that is right for your operating system.
+
+Update - this does not work at the moment due to [PR 1744](https://github.com/cryptomator/cryptomator/pull/1744), as there is no working launcher-script at the moment.
