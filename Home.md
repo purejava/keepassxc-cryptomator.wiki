@@ -38,3 +38,20 @@ The plugin file just needs to be copied to the `target/libs` folder and your are
 Just start the according launcher-script that is right for your operating system.
 
 Update - this does not work at the moment due to [PR 1744](https://github.com/cryptomator/cryptomator/pull/1744), as there is no working launcher-script at the moment.
+
+# Check out the integrity of the downloaded plugin
+Plugin releases are signed. It is wise and more secure to check out for their integrity.
+## Integrity check
+You can check that the version of the keepassxc-cryptomator plugin that you want to install is original and unmodified by verifying the file's signature.
+## Verifying the file's signature
+For example, to check the signature of the file `keepassxc-cryptomator-0.0.2.jar`, you can use this command:
+```
+$ gpg --verify keepassxc-cryptomator-0.0.2.jar.sig keepassxc-cryptomator-0.0.2.jar
+```
+You should sees something like the following output:
+```
+gpg: Signature made Sun Jun 20 16:04:47 2021 CEST
+gpg:                using RSA key A9C262832A8C5408D3DBF3A9884A9D5F00094C9C
+gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [ultimate]
+```
+If you are missing the signing key to verify the download, you can get it [from a keyserver](https://keys.openpgp.org/search?q=ralph%40purejava.org).
