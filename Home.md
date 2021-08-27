@@ -9,7 +9,7 @@ The plugin is feature complete.
 # Releases
 Updated versions of keepassxc-cryptomator are published as releases in [this same GitHub repository](https://github.com/purejava/keepassxc-cryptomator/releases).
 
-Below each release, there is a jar-file called `keepassxc-cryptomator-RELEASE_TAG.jar` that is the ready-to-use plugin.
+Below each release, in the **Assets** section, there is a jar-file called `keepassxc-cryptomator-RELEASE_TAG.jar` that is the ready-to-use plugin.
 
 # Internals
 The plugin is implemented as an uber-jar that consists of a couple of jar files - its dependencies:
