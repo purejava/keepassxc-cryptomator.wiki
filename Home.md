@@ -23,6 +23,8 @@ The jar-file `keepassxc-cryptomator-RELEASE_TAG.jar` just needs to be copied to 
 ## Cryptomator installations on Mac, Linux and Windows
 With [PR 1759](https://github.com/cryptomator/cryptomator/pull/1759) Cryptomator introduces a configurable `pluginDir`, where the plugin can be copied into.
 
+This functionality can be used since Cryptomator release 1.6.0 Beta 2.
+
 The default values for the `pluginDir` on an unchanged Crytomator installation on the different operating systems are:
 | OS      | Default Dir |
 | ------- | ----------- |
