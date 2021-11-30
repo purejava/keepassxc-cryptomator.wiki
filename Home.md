@@ -30,7 +30,7 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 | ------- | ----------- |
 | Mac     | `~/Library/Application Support/Cryptomator/Plugins` |
 | Linux   | `~/.local/share/Cryptomator/plugins` |
-| Windows | `~/AppData/Roaming/Cryptomator/Plugins` |
+| Windows | `%homepath%\AppData\Roaming\Cryptomator\Plugins` |
 
 Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator Preferences as shown in the screenshot above.
 ## Development
