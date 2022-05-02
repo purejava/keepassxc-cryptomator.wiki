@@ -14,7 +14,7 @@ Below each release, in the **Assets** section, there is a jar-file called `keepa
 # Internals
 The plugin is implemented as an uber-jar that consists of a couple of jar files - its dependencies:
 ```txt
-[INFO] Replacing /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.1.1.jar with /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.1.1-shaded.jar
+[INFO] Replacing /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.1.2.jar with /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.1.2-shaded.jar
 ```
 
 The jar-file `keepassxc-cryptomator-RELEASE_TAG.jar` just needs to be copied to Cryptomator which enables and configures the plugin for Cryptomator. The steps for different environments are described below.
@@ -46,13 +46,13 @@ Plugin releases are signed. It is wise and more secure to check out for their in
 ## Integrity check
 You can check that the version of the keepassxc-cryptomator plugin that you want to install is original and unmodified by verifying the file's signature.
 ## Verifying the file's signature
-For example, to check the signature of the file `keepassxc-cryptomator-1.1.1.jar`, you can use this command:
+For example, to check the signature of the file `keepassxc-cryptomator-1.1.2.jar`, you can use this command:
 ```
-$ gpg --verify keepassxc-cryptomator-1.1.1.jar.sig keepassxc-cryptomator-1.1.1.jar
+$ gpg --verify keepassxc-cryptomator-1.1.2.jar.sig keepassxc-cryptomator-1.1.2.jar
 ```
 You should sees something like the following output:
 ```
-gpg: Signature made Wed Apr 20 12:33:41 2022 CEST
+gpg: Signature made Mon May 2 05:56:35 2022 CEST
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [ultimate]
 ```
