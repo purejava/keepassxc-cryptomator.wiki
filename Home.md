@@ -33,6 +33,11 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 | Windows | `%homepath%\AppData\Roaming\Cryptomator\Plugins` |
 
 Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator Preferences as shown in the screenshot above.
+
+A note on how Cryptomator enables password backends (the keepasxc-cryptomator plugin is one of them) on statup: Cryptomator checks on startup, what backends are available. Every available backend gets configured and will show up in the prefs dialog. If it's not there, Cryptomator hadn't configured it and won't be able to use it.
+
+Therefore KeePassXC needs to be running when Cryptomator starts, otherwise using the plugin will not work. If the plugin jar is found by Cryptomator on startup, but KeePassXC is not running, the error message `ERROR org.keepassxc.WindowsConnection - Cannot connect to proxy. Is KeepassXC started?` is written to the logs, but the plugin is not configured in this case and Cryptomator won't be able to use it.
+
 ## Development
 When Cryptomator has been compiled via the CLI with `mvn clean install`, a `target/libs` folder gets created.
 The plugin file just needs to be copied to the `target/libs` folder and your are good to go.
