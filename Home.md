@@ -1,7 +1,7 @@
 # Usage
 keepassxc-cryptomator is a plugin that extends the functionality of Cryptomator. With this plugin configured, Cryptomator can use a KeePassXC database as a backend to store and retrieve passwords for vaults:
 
-<img src="https://user-images.githubusercontent.com/1822238/120931296-3eebf080-c6f1-11eb-8bec-76d05a298ed6.png" width="490" height="382">
+<img src="https://user-images.githubusercontent.com/1822238/188313754-6687a3bd-c7cd-4d52-bd3d-0c262dd5341d.png" width="490" height="382">
 
 # Development status
 The plugin is feature complete.
