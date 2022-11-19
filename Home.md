@@ -57,8 +57,8 @@ $ gpg --verify keepassxc-cryptomator-1.2.0.jar.sig keepassxc-cryptomator-1.2.0.j
 ```
 You should sees something like the following output:
 ```
-gpg: Signature made Fri Nov 18 18:36:09 2022 CEST
+gpg: Signature made Sat Nov 19 09:33:19 2022 CET
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
-gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [ultimate]
+gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
 If you are missing the signing key to verify the download, you can get it [from a keyserver](https://keys.openpgp.org/search?q=ralph%40purejava.org).
