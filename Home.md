@@ -57,7 +57,7 @@ $ gpg --verify keepassxc-cryptomator-1.2.1.jar.sig keepassxc-cryptomator-1.2.1.j
 ```
 You should sees something like the following output:
 ```
-gpg: Signature made Wed 18 Jan 07:03:42 2023 CET
+gpg: Signature made Thu Jan 19 19:51:41 2023 CET
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
