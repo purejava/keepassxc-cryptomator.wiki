@@ -1,7 +1,7 @@
 # Usage
 keepassxc-cryptomator is a plugin that extends the functionality of Cryptomator. With this plugin configured, Cryptomator can use a KeePassXC database as a backend to store and retrieve passwords for vaults:
 
-<img src="https://user-images.githubusercontent.com/1822238/216898174-412ce620-4796-44fc-8184-5d9c32a2143d.png" width="490" height="382">
+<img src="https://user-images.githubusercontent.com/1822238/216898174-412ce620-4796-44fc-8184-5d9c32a2143d.png" width="603" height="382">
 
 # Development status
 The plugin is feature complete.
@@ -32,7 +32,7 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 | Linux   | `~/.local/share/Cryptomator/plugins` |
 | Windows | `%homepath%\AppData\Roaming\Cryptomator\Plugins` |
 
-Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator Preferences as shown in the screenshot above.
+Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
 
 A note on how Cryptomator enables password backends (the keepasxc-cryptomator plugin is one of them) on statup: Cryptomator checks on startup, what backends are available. Every available backend gets configured and will show up in the prefs dialog. If it's not there, Cryptomator hadn't configured it and won't be able to use it.
 
