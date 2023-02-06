@@ -1,7 +1,7 @@
 # Usage
 keepassxc-cryptomator is a plugin that extends the functionality of Cryptomator. With this plugin configured, Cryptomator can use a KeePassXC database as a backend to store and retrieve passwords for vaults:
 
-<img src="https://user-images.githubusercontent.com/1822238/188313754-6687a3bd-c7cd-4d52-bd3d-0c262dd5341d.png" width="490" height="382">
+<img src="https://user-images.githubusercontent.com/1822238/216898174-412ce620-4796-44fc-8184-5d9c32a2143d.png" width="490" height="382">
 
 # Development status
 The plugin is feature complete.
@@ -36,7 +36,7 @@ Copy the plugin file into the appropriate directory and start Cryptomator. That'
 
 A note on how Cryptomator enables password backends (the keepasxc-cryptomator plugin is one of them) on statup: Cryptomator checks on startup, what backends are available. Every available backend gets configured and will show up in the prefs dialog. If it's not there, Cryptomator hadn't configured it and won't be able to use it.
 
-Therefore KeePassXC needs to be running when Cryptomator starts, otherwise using the plugin will not work. If the plugin jar is found by Cryptomator on startup, but KeePassXC is not running, the error message `ERROR org.keepassxc.WindowsConnection - Cannot connect to proxy. Is KeepassXC started?` is written to the logs, but the plugin is not configured in this case and Cryptomator won't be able to use it.
+Therefore KeePassXC needs to be running when Cryptomator starts and the browser integration needs to be enabled in the KeePassXC preferences. Checking "Request to unlock the database if it is locked" is good enough. Otherwise using the plugin will not work. If the plugin jar is found by Cryptomator on startup, but KeePassXC is not running, the error message `ERROR org.keepassxc.WindowsConnection - Cannot connect to proxy. Is KeepassXC started?` is written to the logs, but the plugin is not configured in this case and Cryptomator won't be able to use it.
 
 ## Development
 When Cryptomator has been compiled via the CLI with `mvn clean install`, a `target/libs` folder gets created.
