@@ -61,4 +61,4 @@ gpg: Signature made Thu Jan 19 19:51:41 2023 CET
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
-If you are missing the signing key to verify the download, you can get it [from a keyserver](https://keys.openpgp.org/search?q=ralph%40purejava.org).
+If you are missing the signing key to verify the download, you can get it [from a keyserver](https://keys.openpgp.org/search?q=ralph%40purejava.org) or on the CLI: `gpg --keyserver keys.openpgp.org --search-keys 54CF8E1F55CE7E977A0E41895BFB2076ABC48776`.
