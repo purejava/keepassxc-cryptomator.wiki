@@ -13,4 +13,4 @@ You don't need to worry about that, as normally you never get in touch with this
 
 There is an issue when the randomly generated vault ID starts with a "-" character. In this rare case KeePassXC will fail to find the according password for the Cryptomator vault.
 
-If you run into this issue, take a look at the [according bug repprt](https://github.com/purejava/keepassxc-proxy-access/issues/11). A workaround for this problem is described there as well.
+If you run into this issue, take a look at the [according bug report](https://github.com/purejava/keepassxc-proxy-access/issues/11). A workaround for this problem is described there as well.
