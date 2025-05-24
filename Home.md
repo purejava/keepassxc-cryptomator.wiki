@@ -12,12 +12,7 @@ Updated versions of keepassxc-cryptomator are published as releases in [this sam
 Below each release, in the **Assets** section, there is a jar-file called `keepassxc-cryptomator-RELEASE_TAG.jar` that is the ready-to-use plugin.
 
 # Internals
-The plugin is implemented as an uber-jar that consists of a couple of jar files - its dependencies:
-```txt
-[INFO] Replacing /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.2.7.jar with /home/runner/work/keepassxc-cryptomator/keepassxc-cryptomator/target/keepassxc-cryptomator-1.2.7-shaded.jar
-```
-
-The jar-file `keepassxc-cryptomator-RELEASE_TAG.jar` just needs to be copied to Cryptomator which enables and configures the plugin for Cryptomator. The steps for different environments are described below.
+The plugin is implemented as an uber-jar that consists of a couple of jar files. The jar-file `keepassxc-cryptomator-RELEASE_TAG.jar` just needs to be copied to Cryptomator which enables and configures the plugin for Cryptomator. The steps for different environments are described below.
 
 # Plug it in Cryptomator
 ## Cryptomator installations on Mac, Linux and Windows
@@ -44,13 +39,13 @@ Plugin releases are signed. It is wise and more secure to check out for their in
 ## Integrity check
 You can check that the version of the keepassxc-cryptomator plugin that you want to install is original and unmodified by verifying the file's signature.
 ## Verifying the file's signature
-For example, to check the signature of the file `keepassxc-cryptomator-1.2.7.jar`, you can use this command:
+For example, to check the signature of the file `keepassxc-cryptomator-1.2.8.jar`, you can use this command:
 ```
-$ gpg --verify keepassxc-cryptomator-1.2.7.jar.sig keepassxc-cryptomator-1.2.7.jar
+$ gpg --verify keepassxc-cryptomator-1.2.8.jar.asc keepassxc-cryptomator-1.2.8.jar
 ```
 You should sees something like the following output:
 ```
-gpg: Signature made Tue Dec 17 16:15:17 2024 CET
+gpg: Signature made Sat May 24 13:40:33 2025 CEST
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
