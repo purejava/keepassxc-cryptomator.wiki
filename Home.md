@@ -29,7 +29,7 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 
 Copy the plugin file into the appropriate directory.
 
-Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing the [system-wide advanced configuration](https://docs.cryptomator.org/desktop/advanced-settings/#locating-the-system-wide-advanced-configuration) file `Cryptomator.cfg` and define the `pluginDir`. Examples are as follows:
+Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing the [system-wide advanced configuration](https://docs.cryptomator.org/desktop/advanced-settings/#locating-the-system-wide-advanced-configuration) file `Cryptomator.cfg` and defining the `pluginDir`. Examples are as follows:
 | OS      | `pluginDir` Configuration |
 | ------- | ----------- |
 | Mac     | `java-options=-Dcryptomator.pluginDir=\"@{userhome}/Library/Application Support/Cryptomator/Plugins\""` |
