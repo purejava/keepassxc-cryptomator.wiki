@@ -27,7 +27,16 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 | Linux   | `~/.local/share/Cryptomator/plugins` |
 | Windows | `%homepath%\AppData\Roaming\Cryptomator\Plugins` |
 
-Copy the plugin file into the appropriate directory and start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
+Copy the plugin file into the appropriate directory.
+
+Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing the [system-wide advanced configuration](https://docs.cryptomator.org/desktop/advanced-settings/#locating-the-system-wide-advanced-configuration) file `Cryptomator.cfg` and define the `pluginDir`. Examples are as follows:
+| OS      | `pluginDir` Configuration |
+| ------- | ----------- |
+| Mac     | `java-options=-Dcryptomator.pluginDir=\"@{userhome}/Library/Application Support/Cryptomator/Plugins\""` |
+| Linux   | `java-options=-Dcryptomator.pluginDir=\"@{userhome}/.local/share/Cryptomator/plugins\""` |
+| Windows | `java-options=-Dcryptomator.pluginDir=\"@{appdata}/Cryptomator/Plugins\""` |
+
+Finally, start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
 
 ## Troubleshooting
 A note on how Cryptomator enables password backends (the keepasxc-cryptomator plugin is one of them) on statup: Cryptomator checks on startup, what backends are available. Every available backend gets configured and will show up in the prefs dialog. If it's not there, Cryptomator hadn't configured it and won't be able to use it.
