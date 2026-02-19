@@ -29,12 +29,30 @@ The default values for the `pluginDir` on an unchanged Crytomator installation o
 
 Copy the plugin file into the appropriate directory.
 
-Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing the [system-wide advanced configuration](https://docs.cryptomator.org/desktop/advanced-settings/#locating-the-system-wide-advanced-configuration) file `Cryptomator.cfg` and defining the `pluginDir`. Examples are as follows:
-| OS      | `pluginDir` Configuration |
+Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing an additional simple admin configuration, which persists even in case of updates. The admin config is a JSON file in an OS specific, user account independent location:
+| OS      | Admin Configuration |
 | ------- | ----------- |
-| Mac     | `java-options=-Dcryptomator.pluginDir=@{userhome}/Library/Application Support/Cryptomator/Plugins` |
-| Linux   | `java-options=-Dcryptomator.pluginDir=@{userhome}/.local/share/Cryptomator/plugins` |
-| Windows | `java-options=-Dcryptomator.pluginDir=@{appdata}/Cryptomator/Plugins` |
+| Mac     | `/Library/Application Support/Cryptomator/config.properties` |
+| Linux   | `/etc/cryptmator/config.properties` |
+| Windows | `C:\ProgramData\Cryptomator\config.properties` |
+
+Add the following there (example given for Mac):
+```json
+{
+  ...
+  "cryptomator.pluginDir": "@{userhome}/Library/Application Support/Cryptomator/Plugins",
+  ...
+}
+```
+
+For Windows:
+```json
+{
+  ...
+  "cryptomator.pluginDir": "@{appdata}/Cryptomator/Plugins",
+  ...
+}
+```
 
 Finally, start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
 
