@@ -45,6 +45,15 @@ Add the following there (example given for Mac):
 }
 ```
 
+For Linux:
+```json
+{
+  ...
+  "cryptomator.pluginDir": "@{userhome}/.local/share/Cryptomator/plugins",
+  ...
+}
+```
+
 For Windows:
 ```json
 {
