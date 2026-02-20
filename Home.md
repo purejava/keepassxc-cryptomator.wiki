@@ -38,29 +38,17 @@ Since Cryptomator release 1.19.0 loading plugins is disabled by default and need
 
 Add the following there (example given for Mac):
 ```json
-{
-  ...
-  "cryptomator.pluginDir": "@{userhome}/Library/Application Support/Cryptomator/Plugins",
-  ...
-}
+cryptomator.pluginDir: @{userhome}/Library/Application Support/Cryptomator/Plugins
 ```
 
 For Linux:
 ```json
-{
-  ...
-  "cryptomator.pluginDir": "@{userhome}/.local/share/Cryptomator/plugins",
-  ...
-}
+cryptomator.pluginDir: @{userhome}/.local/share/Cryptomator/plugins
 ```
 
 For Windows:
 ```json
-{
-  ...
-  "cryptomator.pluginDir": "@{appdata}/Cryptomator/Plugins",
-  ...
-}
+cryptomator.pluginDir: @{appdata}/Cryptomator/Plugins
 ```
 
 Finally, start Cryptomator. That's all. The new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
