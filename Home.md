@@ -63,13 +63,13 @@ Plugin releases are signed. It is wise and more secure to check out for their in
 ## Integrity check
 You can check that the version of the keepassxc-cryptomator plugin that you want to install is original and unmodified by verifying the file's signature.
 ## Verifying the file's signature
-For example, to check the signature of the file `keepassxc-cryptomator-1.3.1.jar`, you can use this command:
+For example, to check the signature of the file `keepassxc-cryptomator-1.3.2.jar`, you can use this command:
 ```
-$ gpg --verify keepassxc-cryptomator-1.3.1.jar.asc keepassxc-cryptomator-1.3.1.jar
+$ gpg --verify keepassxc-cryptomator-1.3.2.jar.asc keepassxc-cryptomator-1.3.2.jar
 ```
 You should sees something like the following output:
 ```
-gpg: Signature made Sun Jan 18 17:38:43 2026 CET
+gpg: Signature made Sat Jul 11 14:21:02 2026 CEST
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
